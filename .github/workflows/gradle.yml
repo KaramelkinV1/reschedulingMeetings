@@ -14,7 +14,7 @@ jobs:
           distribution: temurin
           java-version: 11
       - name: Start SUT
-        run: java -jar ./artifacts/app-card-delivery.jar &
+        run: java -jar ./artifacts/app-replan-delivery.jar &
       - name: Grant execute permission
         run: chmod +x gradlew
       - name: Run tests
