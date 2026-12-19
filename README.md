@@ -1,1 +1,2 @@
 [![Build](https://github.com/KaramelkinV1/reschedulingMeetings/actions/workflows/gradle.yml/badge.svg)](https://github.com/KaramelkinV1/reschedulingMeetings/actions/workflows/gradle.yml)
+![img.png](img.png)
